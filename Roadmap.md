@@ -20,7 +20,6 @@ direction TB
   I20("Нотификация и управление ею"):::open
   I16("Соединить логирование и нотификацию"):::open
   I8("В нотификациях админу тегать канал"):::open
-  I2("Тестирование"):::open
 end
 
 subgraph M3 ["v1.2 (2026-12-31)"]
@@ -30,9 +29,11 @@ direction TB
   I25("Дополнительный котроль конфига"):::open
   I23("Наконец, написать тесты, работающие и с сетью, ограничить их запуск."):::open
   I22("Выделить локальную логику #40;только файлы без сети#41;, написать тесты на нее."):::open
+  I2("Тестирование"):::open
 end
 
-I21 --> I2
+I23 --> I2
+I22 --> I2
 I16 --> I20
 I8 --> I20
 
@@ -42,9 +43,10 @@ M2 ==> M3
 linkStyle 0 stroke:#0366d6,stroke-width:2px
 linkStyle 1 stroke:#0366d6,stroke-width:2px
 linkStyle 2 stroke:#0366d6,stroke-width:2px
+linkStyle 3 stroke:#0366d6,stroke-width:2px
 
-linkStyle 3 stroke:#666666,stroke-width:4px
 linkStyle 4 stroke:#666666,stroke-width:4px
+linkStyle 5 stroke:#666666,stroke-width:4px
 
 %% Clickable links
 click M5 href "https://github.com/inat-get/inat-channel/milestone/5"
@@ -57,10 +59,10 @@ click I21 href "https://github.com/inat-get/inat-channel/issues/21"
 click I20 href "https://github.com/inat-get/inat-channel/issues/20"
 click I16 href "https://github.com/inat-get/inat-channel/issues/16"
 click I8 href "https://github.com/inat-get/inat-channel/issues/8"
-click I2 href "https://github.com/inat-get/inat-channel/issues/2"
 click M3 href "https://github.com/inat-get/inat-channel/milestone/3"
 click I26 href "https://github.com/inat-get/inat-channel/issues/26"
 click I25 href "https://github.com/inat-get/inat-channel/issues/25"
 click I23 href "https://github.com/inat-get/inat-channel/issues/23"
 click I22 href "https://github.com/inat-get/inat-channel/issues/22"
+click I2 href "https://github.com/inat-get/inat-channel/issues/2"
 ```
