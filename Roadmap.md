@@ -30,7 +30,6 @@ direction TB
   I25("Дополнительный котроль конфига"):::open
   I23("Наконец, написать тесты, работающие и с сетью, ограничить их запуск."):::open
   I22("Выделить локальную логику #40;только файлы без сети#41;, написать тесты на нее."):::open
-  I19("Реализовать запланированные публикации"):::closed
 end
 
 I21 --> I2
@@ -64,5 +63,4 @@ click I26 href "https://github.com/inat-get/inat-channel/issues/26"
 click I25 href "https://github.com/inat-get/inat-channel/issues/25"
 click I23 href "https://github.com/inat-get/inat-channel/issues/23"
 click I22 href "https://github.com/inat-get/inat-channel/issues/22"
-click I19 href "https://github.com/inat-get/inat-channel/issues/19"
 ```
