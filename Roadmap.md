@@ -4,7 +4,7 @@ flowchart TB
 classDef open fill:#2da44e,color:#fff,stroke:#fff
 classDef closed fill:#57606a,color:#fff,stroke:#fff
 
-subgraph M5 ["v0.9.4 (2026-03-31)"]
+subgraph M5 ["v0.9.4 (2026-05-31)"]
   style M5 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
   I35("Разобрать проблему"):::open
