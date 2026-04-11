@@ -7,6 +7,7 @@ classDef closed fill:#57606a,color:#fff,stroke:#fff
 subgraph M5 ["v0.9.4 (2026-03-31)"]
   style M5 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
+  I35("Разобрать проблему"):::open
   I30("Обрабатывать ошибку парсинга дат"):::open
   I28("Капитализация для английских названий"):::open
 end
@@ -50,6 +51,7 @@ linkStyle 5 stroke:#666666,stroke-width:4px
 
 %% Clickable links
 click M5 href "https://github.com/inat-get/inat-channel/milestone/5"
+click I35 href "https://github.com/inat-get/inat-channel/issues/35"
 click I30 href "https://github.com/inat-get/inat-channel/issues/30"
 click I28 href "https://github.com/inat-get/inat-channel/issues/28"
 click M2 href "https://github.com/inat-get/inat-channel/milestone/2"
