@@ -7,7 +7,7 @@ classDef closed fill:#57606a,color:#fff,stroke:#fff
 subgraph M5 ["v0.9.4 (2026-05-31)"]
   style M5 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
-  I42("Когда нечего постить, не чистятся устаревшие"):::open
+  I42("Когда нечего постить, не чистятся устаревшие"):::closed
   I35("Разобрать проблему"):::closed
   I30("Обрабатывать ошибку парсинга дат"):::open
   I28("Капитализация для английских названий"):::open
