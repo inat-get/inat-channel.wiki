@@ -34,6 +34,7 @@ direction TB
   I2("Тестирование"):::open
 end
 
+I51("Missing debug logging for observation selection — hard to troubleshoot selection logic"):::open
 I50("Critical: Unreliable lock mechanism with fixed 5-minute TTL can cause data corruption"):::open
 I49("Asymmetric behavior in unique_taxon:priority mode causes unpredictable pool management"):::open
 I48("Atomic file writes needed to prevent corruption during save"):::open
@@ -76,6 +77,7 @@ click I25 href "https://github.com/inat-get/inat-channel/issues/25"
 click I23 href "https://github.com/inat-get/inat-channel/issues/23"
 click I22 href "https://github.com/inat-get/inat-channel/issues/22"
 click I2 href "https://github.com/inat-get/inat-channel/issues/2"
+click I51 href "https://github.com/inat-get/inat-channel/issues/51"
 click I50 href "https://github.com/inat-get/inat-channel/issues/50"
 click I49 href "https://github.com/inat-get/inat-channel/issues/49"
 click I48 href "https://github.com/inat-get/inat-channel/issues/48"
