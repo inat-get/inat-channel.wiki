@@ -34,6 +34,8 @@ direction TB
   I2("Тестирование"):::open
 end
 
+I48("Atomic file writes needed to prevent corruption during save"):::open
+I47("Date parsing errors silently replaced with Date.today — masks data corruption"):::open
 I46("Missing environment variable validation causes silent failures in notifications"):::open
 I45("Missing schema validation for iNaturalist API responses — silent nulls on breaking changes"):::open
 
@@ -72,6 +74,8 @@ click I25 href "https://github.com/inat-get/inat-channel/issues/25"
 click I23 href "https://github.com/inat-get/inat-channel/issues/23"
 click I22 href "https://github.com/inat-get/inat-channel/issues/22"
 click I2 href "https://github.com/inat-get/inat-channel/issues/2"
+click I48 href "https://github.com/inat-get/inat-channel/issues/48"
+click I47 href "https://github.com/inat-get/inat-channel/issues/47"
 click I46 href "https://github.com/inat-get/inat-channel/issues/46"
 click I45 href "https://github.com/inat-get/inat-channel/issues/45"
 ```
