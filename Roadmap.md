@@ -34,6 +34,8 @@ direction TB
   I2("Тестирование"):::open
 end
 
+I45("Missing schema validation for iNaturalist API responses — silent nulls on breaking changes"):::open
+
 I23 --> I2
 I22 --> I2
 I16 --> I20
@@ -69,4 +71,5 @@ click I25 href "https://github.com/inat-get/inat-channel/issues/25"
 click I23 href "https://github.com/inat-get/inat-channel/issues/23"
 click I22 href "https://github.com/inat-get/inat-channel/issues/22"
 click I2 href "https://github.com/inat-get/inat-channel/issues/2"
+click I45 href "https://github.com/inat-get/inat-channel/issues/45"
 ```
