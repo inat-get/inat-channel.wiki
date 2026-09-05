@@ -34,6 +34,7 @@ direction TB
   I2("Тестирование"):::open
 end
 
+I49("Asymmetric behavior in unique_taxon:priority mode causes unpredictable pool management"):::open
 I48("Atomic file writes needed to prevent corruption during save"):::open
 I47("Date parsing errors silently replaced with Date.today — masks data corruption"):::open
 I46("Missing environment variable validation causes silent failures in notifications"):::open
@@ -74,6 +75,7 @@ click I25 href "https://github.com/inat-get/inat-channel/issues/25"
 click I23 href "https://github.com/inat-get/inat-channel/issues/23"
 click I22 href "https://github.com/inat-get/inat-channel/issues/22"
 click I2 href "https://github.com/inat-get/inat-channel/issues/2"
+click I49 href "https://github.com/inat-get/inat-channel/issues/49"
 click I48 href "https://github.com/inat-get/inat-channel/issues/48"
 click I47 href "https://github.com/inat-get/inat-channel/issues/47"
 click I46 href "https://github.com/inat-get/inat-channel/issues/46"
