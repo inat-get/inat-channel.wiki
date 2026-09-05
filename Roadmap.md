@@ -34,6 +34,7 @@ direction TB
   I2("Тестирование"):::open
 end
 
+I46("Missing environment variable validation causes silent failures in notifications"):::open
 I45("Missing schema validation for iNaturalist API responses — silent nulls on breaking changes"):::open
 
 I23 --> I2
@@ -71,5 +72,6 @@ click I25 href "https://github.com/inat-get/inat-channel/issues/25"
 click I23 href "https://github.com/inat-get/inat-channel/issues/23"
 click I22 href "https://github.com/inat-get/inat-channel/issues/22"
 click I2 href "https://github.com/inat-get/inat-channel/issues/2"
+click I46 href "https://github.com/inat-get/inat-channel/issues/46"
 click I45 href "https://github.com/inat-get/inat-channel/issues/45"
 ```
